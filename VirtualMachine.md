@@ -10,8 +10,8 @@
 **Response** A list of all virtualMachine entities stored in the database.
 
     [
-      {"name":"Scalarm","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":1},    
-      {"name":"Hyperflow","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":2}
+      {"links":[{"href":"http://example.com:9000/virtualMachine/1","rel":"self"}],"name":"Scalarm","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":1},
+      {"links":[{"href":"http://example.com:9000/virtualMachine/2","rel":"self"}],"name":"Hyperflow","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":2}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ virtualMachine_id     | The id of the virtualMachine.
 
 **Response** Shows the selected virtualMachine entity.
 
-    {"name":"Scalarm","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":1}
+    {"links":[{"href":"http://example.com:9000/virtualMachine/1","rel":"self"}],"name":"Scalarm","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":1}
 
 **Normal Response Code** 200
 
