@@ -42,7 +42,7 @@ cloud_id      | The id of the cloud.
 
 **Request** The name of the cloud.
 
-   {"name":"Flexiant"}
+    {"name":"Flexiant"}
 
 **Response** Contains just the response code.
 
