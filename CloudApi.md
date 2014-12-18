@@ -7,7 +7,7 @@
 
 **Request** This operation does not require a request body.
 
-**Response** A list of all instance entities stored in the database.
+**Response** A list of all cloudApi entities stored in the database.
 
     [
       {"api":1,"cloud":1,"endpoint":"https://neutron-host:8774"},
@@ -40,7 +40,7 @@ cloudApi_id    | The id of the cloudApi.
 
 **Request Parameters** none
 
-**Request** The instance attributes api, cloud and endpoint.
+**Request** The cloudApi attributes api, cloud and endpoint.
 
     {"api":1,"cloud":1,"endpoint":"https://neutron-host:8774"}
 
