@@ -44,7 +44,7 @@ cloud_id      | The id of the cloud.
 
     {"name":"Flexiant"}
 
-**Response** Contains just the response code.
+**Response** No data.
 
 **Normal Response Code** 200
 
@@ -62,7 +62,7 @@ cloud_id      | The id of the cloud.
 
     {"name":"Flexiant"}
 
-**Response** Contains just the response code.
+**Response** No data.
 
 **Normal Response Code** 200
 
