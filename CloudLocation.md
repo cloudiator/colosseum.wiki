@@ -1,0 +1,85 @@
+# CloudLocation Actions
+***
+
+## GET /cloudLocation
+
+**Request Parameters** None
+
+**Request** This operation does not require a request body.
+
+**Response** A list of all cloudImage entities stored in the database.
+
+    [
+      {"cloud":1,"location":1,"uuid":"regionOne/abc"},
+      {"cloud":1,"location":2,"uuid":"regionOne/xyz"}
+    ]
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
+
+## GET /cloudLocation/{cloudLocation_id}
+
+**Request Parameters**
+
+Parameter        | Description
+-------------    | -------------
+cloudLocation_id    | The id of the cloudLocation.
+
+**Request** This operation does not require a request body.
+
+**Response** Shows the selected cloudLocation entity.
+
+    {"cloud":1,"location":1,"uuid":"regionOne/abc"}
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
+
+## PUT /cloudLocation
+
+**Request Parameters** none
+
+**Request** The cloudLocation attributes cloud, location and uuid.
+
+    {"cloud":1,"location":1,"uuid":"regionOne/abc"}
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
+
+## POST /cloudLocation/{cloudLocation_id}
+
+**Request Parameters** 
+
+Parameter           | Description
+-------------       | -------------
+cloudLocation_id    | The id of the cloudLocation to update.
+
+**Request** The cloudLocation attributes cloud, location and uuid.
+
+    {"cloud":1,"location":1,"uuid":"regionOne/abc"}
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
+
+## DELETE /cloudLocation/{cloudLocation_id}
+
+**Request Parameters** 
+
+Parameter          | Description
+-------------      | -------------
+cloudLocation_id   | The id of the cloudLocation to delete.
+
+**Request** None.
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
