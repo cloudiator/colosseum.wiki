@@ -1,0 +1,85 @@
+# Application Actions
+***
+
+## GET /application
+
+**Request Parameters** None
+
+**Request** This operation does not require a request body.
+
+**Response** A list of all application entities stored in the database.
+
+    [
+      {"name":"Hyperflow"},
+      {"name":"Scalarm"}
+    ]
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
+
+## GET /application/{application_id}
+
+**Request Parameters**
+
+Parameter      | Description
+-------------  | -------------
+application_id | The id of the application.
+
+**Request** This operation does not require a request body.
+
+**Response** Shows the selected application entity.
+
+    {"name":"Scalarm"}
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
+
+## PUT /application
+
+**Request Parameters** none
+
+**Request** The application attribute name.
+
+    {"name":"Scalarm"}
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
+
+## POST /application/{application_id}
+
+**Request Parameters** 
+
+Parameter      | Description
+-------------  | -------------
+application_id | The id of the application to update.
+
+**Request** The application attribute name.
+
+    {"name":"Scalarm"}
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
+
+## DELETE /application/{application_id}
+
+**Request Parameters** 
+
+Parameter      | Description
+-------------  | -------------
+application_id | The id of the application to delete.
+
+**Request** None.
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
