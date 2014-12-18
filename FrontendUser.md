@@ -10,8 +10,8 @@
 **Response** A list of all frontendUser entities stored in the database.
 
     [
-        {"firstName":"John","lastName":"Doe","mail":"john.doe@example.com","password":"2ru0wc03c02c2c30c2c32ßc23ßncß32c","repeat":null},
-        {"firstName":"James","lastName":"Smith","mail":"james.smith@example.com","password":"2ru0wc53c32cfc3vc2ff2ßc%/ßncß32c","repeat":null}
+        {"links":[{"href":"http://example.com:9000/frontendUser/1","rel":"self"}],"firstName":"John","lastName":"Doe","mail":"john.doe@example.com","password":"2ru0wc03c02c2c30c2c32ßc23ßncß32c","repeat":null},
+        {"links":[{"href":"http://example.com:9000/frontendUser/2","rel":"self"}],"firstName":"James","lastName":"Smith","mail":"james.smith@example.com","password":"2ru0wc53c32cfc3vc2ff2ßc%/ßncß32c","repeat":null}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ frontendUser_id | The id of the frontendUser.
 
 **Response** Shows the selected frontendUser entity.
 
-    {"firstName":"John","lastName":"Doe","mail":"john.doe@example.com","password":"2ru0wc03c02c2c30c2c32ßc23ßncß32c","repeat":null}
+    {"links":[{"href":"http://example.com:9000/frontendUser/1","rel":"self"}],"firstName":"John","lastName":"Doe","mail":"john.doe@example.com","password":"2ru0wc03c02c2c30c2c32ßc23ßncß32c","repeat":null}
 
 **Normal Response Code** 200
 
