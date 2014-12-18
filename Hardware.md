@@ -56,7 +56,7 @@ hardware_id   | The id of the hardware.
 
 Parameter     | Description
 ------------- | -------------
-hardware_id   | The id of the hardware.
+hardware_id   | The id of the hardware to update.
 
 **Request** The hardware attributes localDiskSpace, mbOfRam and numberOfCpu.
 
@@ -68,13 +68,13 @@ hardware_id   | The id of the hardware.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
 
-## DELETE /cloud/{cloud_id}
+## DELETE /hardware/{hardware_id}
 
 **Request Parameters** 
 
 Parameter     | Description
 ------------- | -------------
-hardware_id   | The id of the hardware.
+hardware_id   | The id of the hardware to delete.
 
 **Request** None.
 
