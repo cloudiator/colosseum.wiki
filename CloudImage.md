@@ -10,8 +10,8 @@
 **Response** A list of all cloudImage entities stored in the database.
 
     [
-      {"cloud":1,"image":2,"uuid":"regionOne/abc"},
-      {"cloud":1,"image":3,"uuid":"regionOne/xyz"}
+      {"links":[{"href":"http://example.com:9000/cloudImage/1","rel":"self"}],"cloud":1,"image":2,"uuid":"regionOne/abc"},
+      {"links":[{"href":"http://example.com:9000/cloudImage/2","rel":"self"}],"cloud":1,"image":3,"uuid":"regionOne/xyz"}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ cloudImage_id    | The id of the cloudImage.
 
 **Response** Shows the selected cloudImage entity.
 
-    {"cloud":1,"image":2,"uuid":"regionOne/abc"}
+    {"links":[{"href":"http://example.com:9000/cloudImage/1","rel":"self"}],"cloud":1,"image":2,"uuid":"regionOne/abc"}
 
 **Normal Response Code** 200
 
