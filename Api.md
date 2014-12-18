@@ -10,8 +10,8 @@
 **Response** A list of all api entities stored in the database.
 
     [
-      {"name":"neutron"},
-      {"name":"nova"}
+      {"links":[{"href":"http://example.com:9000/api/1","rel":"self"}],"name":"neutron"},
+      {"links":[{"href":"http://example.com:9000/api/2","rel":"self"}],"name":"nova"}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ api_id        | The id of the api.
 
 **Response** Shows the selected api entity.
 
-    {"name":"nova"}
+    {"links":[{"href":"http://example.com:9000/api/1","rel":"self"}],"name":"neutron"}
 
 **Normal Response Code** 200
 
