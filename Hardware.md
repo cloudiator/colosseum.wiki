@@ -1,0 +1,85 @@
+# Hardware Actions
+***
+
+## GET /hardware
+
+**Request Parameters** None
+
+**Request** This operation does not require a request body.
+
+**Response** A list of all hardware entities stored in the database.
+
+    [
+      {"name":"Amazon"},
+      {"name":"Flexiant"}
+    ]
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
+
+## GET /hardware/{hardware_id}
+
+**Request Parameters**
+
+Parameter     | Description
+------------- | -------------
+hardware_id   | The id of the hardware.
+
+**Request** This operation does not require a request body.
+
+**Response** Shows the selected hardware entity.
+
+    {"name":"Flexiant"}
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
+
+## PUT /hardware
+
+**Request Parameters** none
+
+**Request** The hardware attributes localDiskSpace, mbOfRam and numberOfCpu.
+
+    {"name":"Flexiant"}
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
+
+## POST /hardware/{hardware_id}
+
+**Request Parameters** 
+
+Parameter     | Description
+------------- | -------------
+hardware_id   | The id of the hardware.
+
+**Request** The hardware attributes localDiskSpace, mbOfRam and numberOfCpu.
+
+    {"name":"Flexiant"}
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
+
+## DELETE /cloud/{cloud_id}
+
+**Request Parameters** 
+
+Parameter     | Description
+------------- | -------------
+hardware_id   | The id of the hardware.
+
+**Request** None.
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
