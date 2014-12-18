@@ -20,6 +20,22 @@
 
 ## GET /cloud/{cloud_id}
 
+**Request Parameters**
+
+Parameter     | Description
+------------- | -------------
+cloud_id      | The id of the cloud.
+
+**Request** This operation does not require a request body.
+
+**Response** Shows the selected cloud entity.
+
+    {"name":"Flexiant"}
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
+
 ## PUT /cloud
 
 ## POST /cloud/{cloud_id}
