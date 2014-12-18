@@ -10,8 +10,8 @@
 **Response** A list of all userCredential entities stored in the database.
 
     [
-      {"cloudApi":1,"credential":1,"frontendUser":1},
-      {"cloudApi":1,"credential":2,"frontendUser":2}
+      {"links":[{"href":"http://example.com:9000/userCredential/1","rel":"self"}],"cloudApi":1,"credential":1,"frontendUser":1},
+      {"links":[{"href":"http://example.com:9000/userCredential/2","rel":"self"}],"cloudApi":1,"credential":3,"frontendUser":2}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ userCredential_id     | The id of the userCredential.
 
 **Response** Shows the selected userCredential entity.
 
-    {"cloudApi":1,"credential":1,"frontendUser":1}
+    {"links":[{"href":"http://example.com:9000/userCredential/1","rel":"self"}],"cloudApi":1,"credential":1,"frontendUser":1}
 
 **Normal Response Code** 200
 
