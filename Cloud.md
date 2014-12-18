@@ -1,13 +1,27 @@
-Cloud Actions
+# Cloud Actions
 ***
 
-GET /cloud
+## GET /cloud
 
-GET /cloud/{cloud_id}
+**Request Parameters** None
 
-PUT /cloud
+**Request** This operation does not require a request body.
 
-POST /cloud/{cloud_id}
+**Response** A list of all cloud entities stored in the database.
 
-DELETE /cloud/{cloud_id}
+    [
+      {"name":"Amazon"},
+      {"name":"Flexiant"}
+    ]
 
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
+
+# GET /cloud/{cloud_id}
+
+# PUT /cloud
+
+# POST /cloud/{cloud_id}
+
+# DELETE /cloud/{cloud_id}
