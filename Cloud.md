@@ -52,4 +52,20 @@ cloud_id      | The id of the cloud.
 
 ## POST /cloud/{cloud_id}
 
+**Request Parameters** 
+
+Parameter     | Description
+------------- | -------------
+cloud_id      | The id of the cloud.
+
+**Request** The name of the cloud.
+
+    {"name":"Flexiant"}
+
+**Response** Contains just the response code.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
+
 ## DELETE /cloud/{cloud_id}
