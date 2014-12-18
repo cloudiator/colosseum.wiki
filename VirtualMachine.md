@@ -1,0 +1,85 @@
+# VirtualMachine Actions
+***
+
+## GET /virtualMachine
+
+**Request Parameters** None
+
+**Request** This operation does not require a request body.
+
+**Response** A list of all virtualMachine entities stored in the database.
+
+    [
+      {"name":"Scalarm","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":1},    
+      {"name":"Hyperflow","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":2}
+    ]
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
+
+## GET /virtualMachine/{virtualMachine_id}
+
+**Request Parameters**
+
+Parameter             | Description
+-------------         | -------------
+virtualMachine_id     | The id of the virtualMachine.
+
+**Request** This operation does not require a request body.
+
+**Response** Shows the selected virtualMachine entity.
+
+    {"name":"Scalarm","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":1}
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
+
+## PUT /virtualMachine
+
+**Request Parameters** none
+
+**Request** The virtualMachine attributes name, cloud, cloudImage, cloudHardware and cloudLocation.
+
+    {"name":"Scalarm","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":1}
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
+
+## POST /virtualMachine/{virtualMachine_id}
+
+**Request Parameters** 
+
+Parameter            | Description
+-------------        | -------------
+virtualMachine_id    | The id of the virtualMachine to update.
+
+**Request** The virtualMachine attributes name, cloud, cloudImage, cloudHardware and cloudLocation.
+
+    {"name":"Scalarm","cloud":1,"cloudImage":1,"cloudHardware":1,"cloudLocation":1}
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
+
+## DELETE /virtualMachine/{virtualMachine_id}
+
+**Request Parameters** 
+
+Parameter           | Description
+-------------       | -------------
+virtualMachine_id   | The id of the virtualMachine to delete.
+
+**Request** None.
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
