@@ -10,8 +10,8 @@
 **Response** A list of all lifecycleComponent entities stored in the database.
 
     [
-      {"name":"MySQLDatabase","download":"wget www.mysql.de","install":"install.sh","start":"start.sh","stop":"stop.sh"},
-      {"name":"Loadbalancer","download":"wget www.loadbalancer.com","install":"install.sh","start":"start.sh","stop":"stop.sh"}
+      {"links":[{"href":"http://example.com:9000/lifecycleComponent/1","rel":"self"}],"name":"MySQLDatabase","download":"wget www.mysql.de","install":"install.sh","start":"start.sh","stop":"stop.sh"},
+      {"links":[{"href":"http://example.com:9000/lifecycleComponent/2","rel":"self"}],"name":"Loadbalancer","download":"wget www.loadbalancer.com","install":"install.sh","start":"start.sh","stop":"stop.sh"}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ lifecycleComponent_id | The id of the lifecycleComponent.
 
 **Response** Shows the selected lifecycleComponent entity.
 
-    {"name":"MySQLDatabase","download":"wget www.mysql.de","install":"install.sh","start":"start.sh","stop":"stop.sh"}
+    {"links":[{"href":"http://example.com:9000/lifecycleComponent/1","rel":"self"}],"name":"MySQLDatabase","download":"wget www.mysql.de","install":"install.sh","start":"start.sh","stop":"stop.sh"}
 
 **Normal Response Code** 200
 
