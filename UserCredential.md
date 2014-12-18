@@ -7,7 +7,7 @@
 
 **Request** This operation does not require a request body.
 
-**Response** A list of all lifecycleComponent entities stored in the database.
+**Response** A list of all userCredential entities stored in the database.
 
     [
       {"cloudApi":1,"credential":1,"frontendUser":1},
