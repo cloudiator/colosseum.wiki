@@ -10,8 +10,8 @@
 **Response** A list of all instance entities stored in the database.
 
     [
-      {"applicationComponent":1,"virtualMachine":1},
-      {"applicationComponent":2,"virtualMachine":1}
+      {"links":[{"href":"http://example.com:9000/instance/1","rel":"self"}],"applicationComponent":1,"virtualMachine":1},
+      {"links":[{"href":"http://example.com:9000/instance/2","rel":"self"}],"applicationComponent":2,"virtualMachine":1}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ instance_id    | The id of the instance.
 
 **Response** Shows the selected instance entity.
 
-    {"applicationComponent":1,"virtualMachine":1}
+     {"links":[{"href":"http://example.com:9000/instance/1","rel":"self"}],"applicationComponent":1,"virtualMachine":1}
 
 **Normal Response Code** 200
 
