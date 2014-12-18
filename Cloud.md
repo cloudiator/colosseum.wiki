@@ -18,10 +18,10 @@
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
 
-# GET /cloud/{cloud_id}
+## GET /cloud/{cloud_id}
 
-# PUT /cloud
+## PUT /cloud
 
-# POST /cloud/{cloud_id}
+## POST /cloud/{cloud_id}
 
-# DELETE /cloud/{cloud_id}
+## DELETE /cloud/{cloud_id}
