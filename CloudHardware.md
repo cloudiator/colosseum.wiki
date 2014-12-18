@@ -10,8 +10,8 @@
 **Response** A list of all cloudHardware entities stored in the database.
 
     [
-      {"cloud":1,"hardware":1,"uuid":"regionOne/xyz"},
-      {"cloud":1,"hardware":2,"uuid":"regionOne/abc"
+      {"links":[{"href":"http://example.com:9000/cloudHardware/1","rel":"self"}],"cloud":1,"hardware":1,"uuid":"regionOne/xyz"},        
+      {"links":[{"href":"http://example.com:9000/cloudHardware/2","rel":"self"}],"cloud":1,"hardware":2,"uuid":"regionOne/abc"}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ cloudHardware_id    | The id of the cloudHardware.
 
 **Response** Shows the selected cloudHardware entity.
 
-    {"cloud":1,"hardware":1,"uuid":"regionOne/xyz"}
+     {"links":[{"href":"http://example.com:9000/cloudHardware/1","rel":"self"}],"cloud":1,"hardware":1,"uuid":"regionOne/xyz"}
 
 **Normal Response Code** 200
 
