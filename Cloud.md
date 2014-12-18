@@ -69,3 +69,17 @@ cloud_id      | The id of the cloud.
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
 
 ## DELETE /cloud/{cloud_id}
+
+**Request Parameters** 
+
+Parameter     | Description
+------------- | -------------
+cloud_id      | The id of the cloud.
+
+**Request** None.
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
