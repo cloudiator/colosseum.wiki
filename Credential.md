@@ -10,8 +10,8 @@
 **Response** A list of all credential entities stored in the database.
 
     [
-      {"user":"john","secret":"secret"},
-      {"user":"doe","secret":"secret"}
+      {"links":[{"href":"http://example.com:9000/credential/1","rel":"self"}],"user":"john","secret":"secret"},
+      {"links":[{"href":"http://example.com:9000/credential/2","rel":"self"}],"user":"doe","secret":"secret"}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ credential_id  | The id of the credential.
 
 **Response** Shows the selected credential entity.
 
-    {"user":"john","secret":"secret"}
+    {"links":[{"href":"http://example.com:9000/credential/1","rel":"self"}],"user":"john","secret":"secret"}
 
 **Normal Response Code** 200
 
