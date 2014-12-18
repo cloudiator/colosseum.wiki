@@ -10,8 +10,8 @@
 **Response** A list of all image entities stored in the database.
 
     [
-      {"name":"Ubuntu-Cloud-Image","operatingSystem":1},
-      {"name":"CentOS-Cloud-Image","operatingSystem":1}
+      {"links":[{"href":"http://example.com:9000/image/1","rel":"self"}],"name":"Ubuntu-Cloud-Image","operatingSystem":1},
+      {"links":[{"href":"http://example.com:9000/image/2","rel":"self"}],"name":"CentOS-Cloud-Image","operatingSystem":1}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ image_id      | The id of the image.
 
 **Response** Shows the selected image entity.
 
-    {"name":"Ubuntu-Cloud-Image","operatingSystem":1}
+    {"links":[{"href":"http://example.com:9000/image/1","rel":"self"}],"name":"Ubuntu-Cloud-Image","operatingSystem":1}
 
 **Normal Response Code** 200
 
