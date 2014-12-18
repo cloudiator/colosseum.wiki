@@ -10,8 +10,8 @@
 **Response** A list of all hardware entities stored in the database.
 
     [
-      {"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000},
-      {"numberOfCpu":8,"mbOfRam":8192,"localDiskSpace":40000}
+      {"links":[{"href":"http://example.com:9000/hardware/1","rel":"self"}],"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000},
+      {"links":[{"href":"http://example.com:9000/hardware/2","rel":"self"}],"numberOfCpu":8,"mbOfRam":8192,"localDiskSpace":40000}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ hardware_id   | The id of the hardware.
 
 **Response** Shows the selected hardware entity.
 
-    {"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000}
+    {"links":[{"href":"http://example.com:9000/hardware/1","rel":"self"}],"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000}
 
 **Normal Response Code** 200
 
