@@ -10,8 +10,8 @@
 **Response** A list of all cloudLocation entities stored in the database.
 
     [
-      {"cloud":1,"location":1,"uuid":"regionOne/abc"},
-      {"cloud":1,"location":2,"uuid":"regionOne/xyz"}
+      {"links":[{"href":"http://example.com:9000/cloudLocation/1","rel":"self"}],"cloud":1,"location":1,"uuid":"regionOne/abc"},  
+      {"links":[{"href":"http://example.com:9000/cloudLocation/2","rel":"self"}],"cloud":1,"location":1,"uuid":"regionOne/xyz"}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ cloudLocation_id    | The id of the cloudLocation.
 
 **Response** Shows the selected cloudLocation entity.
 
-    {"cloud":1,"location":1,"uuid":"regionOne/abc"}
+    {"links":[{"href":"http://example.com:9000/cloudLocation/1","rel":"self"}],"cloud":1,"location":1,"uuid":"regionOne/abc"}
 
 **Normal Response Code** 200
 
