@@ -10,8 +10,8 @@
 **Response** A list of all virtualMachine entities stored in the database.
 
     [
-      {"application":1,"component":1},
-      {"application":2,"component":2}
+      {"links":[{"href":"http://example.com:9000/applicationComponent/1","rel":"self"}],"application":1,"component":1},
+      {"links":[{"href":"http://example.com:9000/applicationComponent/2","rel":"self"}],"application":2,"component":2}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ applicationComponent_id    | The id of the applicationComponent.
 
 **Response** Shows the selected applicationComponent entity.
 
-    {"application":1,"component":1}
+     {"links":[{"href":"http://example.com:9000/applicationComponent/1","rel":"self"}],"application":1,"component":1}
 
 **Normal Response Code** 200
 
