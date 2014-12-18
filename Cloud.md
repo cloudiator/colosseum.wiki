@@ -56,7 +56,7 @@ cloud_id      | The id of the cloud.
 
 Parameter     | Description
 ------------- | -------------
-cloud_id      | The id of the cloud.
+cloud_id      | The id of the cloud to update.
 
 **Request** The name of the cloud.
 
@@ -74,7 +74,7 @@ cloud_id      | The id of the cloud.
 
 Parameter     | Description
 ------------- | -------------
-cloud_id      | The id of the cloud.
+cloud_id      | The id of the cloud to delete.
 
 **Request** None.
 
