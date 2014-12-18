@@ -1,4 +1,4 @@
-# CloudApi Actions
+# CloudImage Actions
 ***
 
 ## GET /cloudImage
