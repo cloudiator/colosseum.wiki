@@ -10,8 +10,8 @@
 **Response** A list of all hardware entities stored in the database.
 
     [
-      {"name":"Amazon"},
-      {"name":"Flexiant"}
+      {"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000},
+      {"numberOfCpu":8,"mbOfRam":8192,"localDiskSpace":40000}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ hardware_id   | The id of the hardware.
 
 **Response** Shows the selected hardware entity.
 
-    {"name":"Flexiant"}
+    {"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000}
 
 **Normal Response Code** 200
 
@@ -42,7 +42,7 @@ hardware_id   | The id of the hardware.
 
 **Request** The hardware attributes localDiskSpace, mbOfRam and numberOfCpu.
 
-    {"name":"Flexiant"}
+    {"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000}
 
 **Response** No data.
 
@@ -60,7 +60,7 @@ hardware_id   | The id of the hardware.
 
 **Request** The hardware attributes localDiskSpace, mbOfRam and numberOfCpu.
 
-    {"name":"Flexiant"}
+    {"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000}
 
 **Response** No data.
 
