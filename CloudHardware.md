@@ -1,0 +1,85 @@
+# CloudHardware Actions
+***
+
+## GET /cloudHardware
+
+**Request Parameters** None
+
+**Request** This operation does not require a request body.
+
+**Response** A list of all cloudHardware entities stored in the database.
+
+    [
+      {"cloud":1,"hardware":1,"uuid":"regionOne/xyz"},
+      {"cloud":1,"hardware":2,"uuid":"regionOne/abc"
+    ]
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
+
+## GET /cloudHardware/{cloudHardware_id}
+
+**Request Parameters**
+
+Parameter           | Description
+-------------       | -------------
+cloudHardware_id    | The id of the cloudHardware.
+
+**Request** This operation does not require a request body.
+
+**Response** Shows the selected cloudHardware entity.
+
+    {"cloud":1,"hardware":1,"uuid":"regionOne/xyz"}
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
+
+## PUT /cloudHardware
+
+**Request Parameters** none
+
+**Request** The cloudHardware attributes cloud, hardware and uuid.
+
+    {"cloud":1,"hardware":1,"uuid":"regionOne/xyz"}
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
+
+## POST /cloudHardware/{cloudHardware_id}
+
+**Request Parameters** 
+
+Parameter           | Description
+-------------       | -------------
+cloudHardware_id    | The id of the cloudHardware to update.
+
+**Request** The cloudHardware attributes cloud, hardware and uuid.
+
+    {"cloud":1,"hardware":1,"uuid":"regionOne/xyz"}
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
+
+## DELETE /cloudHardware/{cloudHardware_id}
+
+**Request Parameters** 
+
+Parameter          | Description
+-------------      | -------------
+cloudHardware_id   | The id of the cloudHardware to delete.
+
+**Request** None.
+
+**Response** No data.
+
+**Normal Response Code** 200
+
+**Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
