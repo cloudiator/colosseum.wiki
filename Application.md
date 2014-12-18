@@ -10,8 +10,8 @@
 **Response** A list of all application entities stored in the database.
 
     [
-      {"name":"Hyperflow"},
-      {"name":"Scalarm"}
+      {"links":[{"href":"http://example.com:9000/application/1","rel":"self"}],"name":"Hyperflow"},
+      {"links":[{"href":"http://example.com:9000/application/2","rel":"self"}],"name":"Scalarm"}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ application_id | The id of the application.
 
 **Response** Shows the selected application entity.
 
-    {"name":"Scalarm"}
+    {"links":[{"href":"http://example.com:9000/application/1","rel":"self"}],"name":"Hyperflow"}
 
 **Normal Response Code** 200
 
