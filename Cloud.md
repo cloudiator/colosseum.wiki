@@ -10,8 +10,8 @@
 **Response** A list of all cloud entities stored in the database.
 
     [
-      {"name":"Amazon"},
-      {"name":"Flexiant"}
+      {"links":[{"href":"http://example.com:9000/cloud/1","rel":"self"}],"name":"amazon"},
+      {"links":[{"href":"http://example.com:9000/cloud/2","rel":"self"}],"name":"flexiant"}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ cloud_id      | The id of the cloud.
 
 **Response** Shows the selected cloud entity.
 
-    {"name":"Flexiant"}
+    {"links":[{"href":"http://example.com:9000/cloud/1","rel":"self"}],"name":"amazon"}
 
 **Normal Response Code** 200
 
