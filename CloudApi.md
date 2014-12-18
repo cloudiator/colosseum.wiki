@@ -10,8 +10,8 @@
 **Response** A list of all cloudApi entities stored in the database.
 
     [
-      {"api":1,"cloud":1,"endpoint":"https://neutron-host:8774"},
-      {"api":2,"cloud":1,"endpoint":"https://neutron-host:9696"}
+      {"links":[{"href":"http://example.com:9000/cloudApi/1","rel":"self"}],"api":2,"cloud":1,"endpoint":"https://neutron-host:9696"},
+      {"links":[{"href":"http://example.com:9000/cloudApi/2","rel":"self"}],"api":1,"cloud":1,"endpoint":"https://neutron-host:8774"}
     ]
 
 **Normal Response Code** 200
@@ -30,7 +30,7 @@ cloudApi_id    | The id of the cloudApi.
 
 **Response** Shows the selected cloudApi entity.
 
-    {"api":1,"cloud":1,"endpoint":"https://neutron-host:8774"}
+    {"links":[{"href":"http://example.com:9000/cloudApi/1","rel":"self"}],"api":2,"cloud":1,"endpoint":"https://neutron-host:9696"}
 
 **Normal Response Code** 200
 
