@@ -7,7 +7,7 @@
 
 **Request** This operation does not require a request body.
 
-**Response** A list of all cloudImage entities stored in the database.
+**Response** A list of all cloudLocation entities stored in the database.
 
     [
       {"cloud":1,"location":1,"uuid":"regionOne/abc"},
