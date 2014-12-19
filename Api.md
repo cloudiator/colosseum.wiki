@@ -14,7 +14,7 @@
    {
       "links":[
          {
-            "href":"http://example.com:9000/api/1",
+            "href":"http://example.com:9000/api/api/1",
             "rel":"self"
          }
       ],
@@ -23,7 +23,7 @@
    {
       "links":[
          {
-            "href":"http://example.com:9000/api/2",
+            "href":"http://example.com:9000/api/api/2",
             "rel":"self"
          }
       ],
