@@ -1,24 +1,44 @@
 # ApplicationComponent Actions
 ***
 
-## GET /applicationComponent
+## GET /api/applicationComponent
 
 **Request Parameters** None
 
 **Request** This operation does not require a request body.
 
-**Response** A list of all virtualMachine entities stored in the database.
+**Response** A list of all application component entities stored in the database.
 
-    [
-      {"links":[{"href":"http://example.com:9000/applicationComponent/1","rel":"self"}],"application":1,"component":1},
-      {"links":[{"href":"http://example.com:9000/applicationComponent/2","rel":"self"}],"application":2,"component":2}
-    ]
+```
+[
+   {
+      "links":[
+         {
+            "href":"http://example.com:9000/api/applicationComponent/1",
+            "rel":"self"
+         }
+      ],
+      "application":1,
+      "component":1
+   },
+   {
+      "links":[
+         {
+            "href":"http://example.com:9000/api/applicationComponent/2",
+            "rel":"self"
+         }
+      ],
+      "application":2,
+      "component":2
+   }
+]
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
 
-## GET /applicationComponent/{applicationComponent_id}
+## GET /api/applicationComponent/{applicationComponent_id}
 
 **Request Parameters**
 
@@ -30,13 +50,24 @@ applicationComponent_id    | The id of the applicationComponent.
 
 **Response** Shows the selected applicationComponent entity.
 
-     {"links":[{"href":"http://example.com:9000/applicationComponent/1","rel":"self"}],"application":1,"component":1}
+```
+{
+   "links":[
+      {
+         "href":"http://example.com:9000/api/applicationComponent/1",
+         "rel":"self"
+      }
+   ],
+   "application":1,
+   "component":1
+}
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
 
-## PUT /applicationComponent
+## PUT /api/applicationComponent
 
 **Request Parameters** none
 
@@ -50,7 +81,7 @@ applicationComponent_id    | The id of the applicationComponent.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
 
-## POST /applicationComponent/{applicationComponent_id}
+## POST /api/applicationComponent/{applicationComponent_id}
 
 **Request Parameters** 
 
@@ -68,7 +99,7 @@ applicationComponent_id  | The id of the applicationComponent to update.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
 
-## DELETE /applicationComponent/{applicationComponent_id}
+## DELETE /api/applicationComponent/{applicationComponent_id}
 
 **Request Parameters** 
 
