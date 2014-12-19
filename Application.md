@@ -1,7 +1,7 @@
 # Application Actions
 ***
 
-## GET /application
+## GET /api/application
 
 **Request Parameters** None
 
@@ -9,16 +9,34 @@
 
 **Response** A list of all application entities stored in the database.
 
-    [
-      {"links":[{"href":"http://example.com:9000/application/1","rel":"self"}],"name":"Hyperflow"},
-      {"links":[{"href":"http://example.com:9000/application/2","rel":"self"}],"name":"Scalarm"}
-    ]
+```
+[  
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/api/application/1",
+            "rel":"self"
+         }
+      ],
+      "name":"Hyperflow"
+   },
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/api/application/2",
+            "rel":"self"
+         }
+      ],
+      "name":"Scalarm"
+   }
+]
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
 
-## GET /application/{application_id}
+## GET /api/application/{application_id}
 
 **Request Parameters**
 
@@ -30,13 +48,23 @@ application_id | The id of the application.
 
 **Response** Shows the selected application entity.
 
-    {"links":[{"href":"http://example.com:9000/application/1","rel":"self"}],"name":"Hyperflow"}
+```
+{
+   "links":[
+      {
+         "href":"http://example.com:9000/api/application/1",
+         "rel":"self"
+      }
+   ],
+   "name":"Hyperflow"
+}
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
 
-## PUT /application
+## PUT /api/application
 
 **Request Parameters** none
 
@@ -50,7 +78,7 @@ application_id | The id of the application.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
 
-## POST /application/{application_id}
+## POST /api/application/{application_id}
 
 **Request Parameters** 
 
@@ -68,7 +96,7 @@ application_id | The id of the application to update.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
 
-## DELETE /application/{application_id}
+## DELETE /api/application/{application_id}
 
 **Request Parameters** 
 
