@@ -1,7 +1,7 @@
 # Credential Actions
 ***
 
-## GET /credential
+## GET /api/credential
 
 **Request Parameters** None
 
@@ -9,16 +9,36 @@
 
 **Response** A list of all credential entities stored in the database.
 
-    [
-      {"links":[{"href":"http://example.com:9000/credential/1","rel":"self"}],"user":"john","secret":"secret"},
-      {"links":[{"href":"http://example.com:9000/credential/2","rel":"self"}],"user":"doe","secret":"secret"}
-    ]
+```
+[  
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/credential/1",
+            "rel":"self"
+         }
+      ],
+      "user":"john",
+      "secret":"secret"
+   },
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/credential/2",
+            "rel":"self"
+         }
+      ],
+      "user":"doe",
+      "secret":"secret"
+   }
+]
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
 
-## GET /credential/{credential_id}
+## GET /api/credential/{credential_id}
 
 **Request Parameters**
 
@@ -30,19 +50,35 @@ credential_id  | The id of the credential.
 
 **Response** Shows the selected credential entity.
 
-    {"links":[{"href":"http://example.com:9000/credential/1","rel":"self"}],"user":"john","secret":"secret"}
+```
+{  
+   "links":[  
+      {  
+         "href":"http://example.com:9000/credential/1",
+         "rel":"self"
+      }
+   ],
+   "user":"john",
+   "secret":"secret"
+}
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
 
-## PUT /credential
+## PUT /api/credential
 
 **Request Parameters** none
 
 **Request** The credential attributes user and secret.
 
-    {"user":"john","secret":"secret"}
+```
+{  
+   "user":"john",
+   "secret":"secret"
+}
+```
 
 **Response** No data.
 
@@ -50,7 +86,7 @@ credential_id  | The id of the credential.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
 
-## POST /credential/{credential_id}
+## POST /api/credential/{credential_id}
 
 **Request Parameters** 
 
@@ -60,7 +96,12 @@ credential_id  | The id of the credential to update.
 
 **Request** The credential attributes user and secret.
 
-    {"user":"john","secret":"secret"}
+```
+{  
+   "user":"john",
+   "secret":"secret"
+}
+```
 
 **Response** No data.
 
@@ -68,7 +109,7 @@ credential_id  | The id of the credential to update.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
 
-## DELETE /credential/{credential_id}
+## DELETE /api/credential/{credential_id}
 
 **Request Parameters** 
 
