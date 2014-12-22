@@ -1,7 +1,7 @@
 # CloudLocation Actions
 ***
 
-## GET /cloudLocation
+## GET /api/cloudLocation
 
 **Request Parameters** None
 
@@ -9,16 +9,38 @@
 
 **Response** A list of all cloudLocation entities stored in the database.
 
-    [
-      {"links":[{"href":"http://example.com:9000/cloudLocation/1","rel":"self"}],"cloud":1,"location":1,"uuid":"regionOne/abc"},  
-      {"links":[{"href":"http://example.com:9000/cloudLocation/2","rel":"self"}],"cloud":1,"location":1,"uuid":"regionOne/xyz"}
-    ]
+```
+[  
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/cloudLocation/1",
+            "rel":"self"
+         }
+      ],
+      "cloud":1,
+      "location":1,
+      "uuid":"regionOne/abc"
+   },
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/cloudLocation/2",
+            "rel":"self"
+         }
+      ],
+      "cloud":1,
+      "location":1,
+      "uuid":"regionOne/xyz"
+   }
+]
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
 
-## GET /cloudLocation/{cloudLocation_id}
+## GET /api/cloudLocation/{cloudLocation_id}
 
 **Request Parameters**
 
@@ -30,19 +52,37 @@ cloudLocation_id    | The id of the cloudLocation.
 
 **Response** Shows the selected cloudLocation entity.
 
-    {"links":[{"href":"http://example.com:9000/cloudLocation/1","rel":"self"}],"cloud":1,"location":1,"uuid":"regionOne/abc"}
+```
+{  
+   "links":[  
+      {  
+         "href":"http://example.com:9000/cloudLocation/1",
+         "rel":"self"
+      }
+   ],
+   "cloud":1,
+   "location":1,
+   "uuid":"regionOne/abc"
+}
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
 
-## PUT /cloudLocation
+## PUT /api/cloudLocation
 
 **Request Parameters** none
 
 **Request** The cloudLocation attributes cloud, location and uuid.
 
-    {"cloud":1,"location":1,"uuid":"regionOne/abc"}
+```
+{  
+   "cloud":1,
+   "location":1,
+   "uuid":"regionOne/abc"
+}
+```
 
 **Response** No data.
 
@@ -50,7 +90,7 @@ cloudLocation_id    | The id of the cloudLocation.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
 
-## POST /cloudLocation/{cloudLocation_id}
+## POST /api/cloudLocation/{cloudLocation_id}
 
 **Request Parameters** 
 
@@ -60,7 +100,13 @@ cloudLocation_id    | The id of the cloudLocation to update.
 
 **Request** The cloudLocation attributes cloud, location and uuid.
 
-    {"cloud":1,"location":1,"uuid":"regionOne/abc"}
+```
+{  
+   "cloud":1,
+   "location":1,
+   "uuid":"regionOne/abc"
+}
+```
 
 **Response** No data.
 
@@ -68,7 +114,7 @@ cloudLocation_id    | The id of the cloudLocation to update.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
 
-## DELETE /cloudLocation/{cloudLocation_id}
+## DELETE /api/cloudLocation/{cloudLocation_id}
 
 **Request Parameters** 
 
