@@ -1,7 +1,7 @@
 # UserCredential Actions
 ***
 
-## GET /userCredential
+## GET /api/userCredential
 
 **Request Parameters** None
 
@@ -9,16 +9,38 @@
 
 **Response** A list of all userCredential entities stored in the database.
 
-    [
-      {"links":[{"href":"http://example.com:9000/userCredential/1","rel":"self"}],"cloudApi":1,"credential":1,"frontendUser":1},
-      {"links":[{"href":"http://example.com:9000/userCredential/2","rel":"self"}],"cloudApi":1,"credential":3,"frontendUser":2}
-    ]
+```
+[  
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/userCredential/1",
+            "rel":"self"
+         }
+      ],
+      "cloudApi":1,
+      "credential":1,
+      "frontendUser":1
+   },
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/userCredential/2",
+            "rel":"self"
+         }
+      ],
+      "cloudApi":1,
+      "credential":3,
+      "frontendUser":2
+   }
+]
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
 
-## GET /userCredential/{userCredential_id}
+## GET /api/userCredential/{userCredential_id}
 
 **Request Parameters**
 
@@ -30,19 +52,37 @@ userCredential_id     | The id of the userCredential.
 
 **Response** Shows the selected userCredential entity.
 
-    {"links":[{"href":"http://example.com:9000/userCredential/1","rel":"self"}],"cloudApi":1,"credential":1,"frontendUser":1}
+```
+{  
+   "links":[  
+      {  
+         "href":"http://example.com:9000/userCredential/1",
+         "rel":"self"
+      }
+   ],
+   "cloudApi":1,
+   "credential":1,
+   "frontendUser":1
+}
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
 
-## PUT /userCredential
+## PUT /api/userCredential
 
 **Request Parameters** none
 
 **Request** The userCredential attributes cloudApi, credential and frontendUser.
 
-    {"cloudApi":1,"credential":1,"frontendUser":1}
+```
+{  
+   "cloudApi":1,
+   "credential":1,
+   "frontendUser":1
+}   
+```
 
 **Response** No data.
 
@@ -50,7 +90,7 @@ userCredential_id     | The id of the userCredential.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
 
-## POST /userCredential/{userCredential_id}
+## POST /api/userCredential/{userCredential_id}
 
 **Request Parameters** 
 
@@ -60,7 +100,13 @@ userCredential_id    | The id of the userCredential to update.
 
 **Request** The userCredential attributes cloudApi, credential and frontendUser.
 
-    {"cloudApi":1,"credential":1,"frontendUser":1}
+```
+{  
+   "cloudApi":1,
+   "credential":1,
+   "frontendUser":1
+}
+```
 
 **Response** No data.
 
@@ -68,7 +114,7 @@ userCredential_id    | The id of the userCredential to update.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
 
-## DELETE /userCredential/{userCredential_id}
+## DELETE /api/userCredential/{userCredential_id}
 
 **Request Parameters** 
 
