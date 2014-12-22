@@ -1,7 +1,7 @@
 # Hardware Actions
 ***
 
-## GET /hardware
+## GET /api/hardware
 
 **Request Parameters** None
 
@@ -9,16 +9,38 @@
 
 **Response** A list of all hardware entities stored in the database.
 
-    [
-      {"links":[{"href":"http://example.com:9000/hardware/1","rel":"self"}],"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000},
-      {"links":[{"href":"http://example.com:9000/hardware/2","rel":"self"}],"numberOfCpu":8,"mbOfRam":8192,"localDiskSpace":40000}
-    ]
+```
+[  
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/hardware/1",
+            "rel":"self"
+         }
+      ],
+      "numberOfCpu":4,
+      "mbOfRam":4096,
+      "localDiskSpace":20000
+   },
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/hardware/2",
+            "rel":"self"
+         }
+      ],
+      "numberOfCpu":8,
+      "mbOfRam":8192,
+      "localDiskSpace":40000
+   }
+]
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
 
-## GET /hardware/{hardware_id}
+## GET /api/hardware/{hardware_id}
 
 **Request Parameters**
 
@@ -30,19 +52,37 @@ hardware_id   | The id of the hardware.
 
 **Response** Shows the selected hardware entity.
 
-    {"links":[{"href":"http://example.com:9000/hardware/1","rel":"self"}],"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000}
+```
+{  
+   "links":[  
+      {  
+         "href":"http://example.com:9000/hardware/1",
+         "rel":"self"
+      }
+   ],
+   "numberOfCpu":4,
+   "mbOfRam":4096,
+   "localDiskSpace":20000
+}
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
 
-## PUT /hardware
+## PUT /api/hardware
 
 **Request Parameters** none
 
 **Request** The hardware attributes localDiskSpace, mbOfRam and numberOfCpu.
 
-    {"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000}
+```
+{  
+   "numberOfCpu":4,
+   "mbOfRam":4096,
+   "localDiskSpace":20000
+} 
+```
 
 **Response** No data.
 
@@ -50,7 +90,7 @@ hardware_id   | The id of the hardware.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
 
-## POST /hardware/{hardware_id}
+## POST /api/hardware/{hardware_id}
 
 **Request Parameters** 
 
@@ -60,7 +100,13 @@ hardware_id   | The id of the hardware to update.
 
 **Request** The hardware attributes localDiskSpace, mbOfRam and numberOfCpu.
 
-    {"numberOfCpu":4,"mbOfRam":4096,"localDiskSpace":20000}
+```
+{  
+   "numberOfCpu":4,
+   "mbOfRam":4096,
+   "localDiskSpace":20000
+}
+```
 
 **Response** No data.
 
@@ -68,7 +114,7 @@ hardware_id   | The id of the hardware to update.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
 
-## DELETE /hardware/{hardware_id}
+## DELETE /api/hardware/{hardware_id}
 
 **Request Parameters** 
 
