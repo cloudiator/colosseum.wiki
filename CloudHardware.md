@@ -1,7 +1,7 @@
 # CloudHardware Actions
 ***
 
-## GET /cloudHardware
+## GET /api/cloudHardware
 
 **Request Parameters** None
 
@@ -9,16 +9,38 @@
 
 **Response** A list of all cloudHardware entities stored in the database.
 
-    [
-      {"links":[{"href":"http://example.com:9000/cloudHardware/1","rel":"self"}],"cloud":1,"hardware":1,"uuid":"regionOne/xyz"},        
-      {"links":[{"href":"http://example.com:9000/cloudHardware/2","rel":"self"}],"cloud":1,"hardware":2,"uuid":"regionOne/abc"}
-    ]
+```
+[  
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/cloudHardware/1",
+            "rel":"self"
+         }
+      ],
+      "cloud":1,
+      "hardware":1,
+      "uuid":"regionOne/xyz"
+   },
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/cloudHardware/2",
+            "rel":"self"
+         }
+      ],
+      "cloud":1,
+      "hardware":2,
+      "uuid":"regionOne/abc"
+   }
+]
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
 
-## GET /cloudHardware/{cloudHardware_id}
+## GET /api/cloudHardware/{cloudHardware_id}
 
 **Request Parameters**
 
@@ -30,19 +52,37 @@ cloudHardware_id    | The id of the cloudHardware.
 
 **Response** Shows the selected cloudHardware entity.
 
-     {"links":[{"href":"http://example.com:9000/cloudHardware/1","rel":"self"}],"cloud":1,"hardware":1,"uuid":"regionOne/xyz"}
+```
+{  
+   "links":[  
+      {  
+         "href":"http://example.com:9000/cloudHardware/1",
+         "rel":"self"
+      }
+   ],
+   "cloud":1,
+   "hardware":1,
+   "uuid":"regionOne/xyz"
+}
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
 
-## PUT /cloudHardware
+## PUT /api/cloudHardware
 
 **Request Parameters** none
 
 **Request** The cloudHardware attributes cloud, hardware and uuid.
 
-    {"cloud":1,"hardware":1,"uuid":"regionOne/xyz"}
+```
+{  
+   "cloud":1,
+   "hardware":1,
+   "uuid":"regionOne/xyz"
+}
+```
 
 **Response** No data.
 
@@ -50,7 +90,7 @@ cloudHardware_id    | The id of the cloudHardware.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
 
-## POST /cloudHardware/{cloudHardware_id}
+## POST /api/cloudHardware/{cloudHardware_id}
 
 **Request Parameters** 
 
@@ -60,7 +100,13 @@ cloudHardware_id    | The id of the cloudHardware to update.
 
 **Request** The cloudHardware attributes cloud, hardware and uuid.
 
-    {"cloud":1,"hardware":1,"uuid":"regionOne/xyz"}
+```
+{  
+   "cloud":1,
+   "hardware":1,
+   "uuid":"regionOne/xyz"
+}
+```
 
 **Response** No data.
 
@@ -68,7 +114,7 @@ cloudHardware_id    | The id of the cloudHardware to update.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
 
-## DELETE /cloudHardware/{cloudHardware_id}
+## DELETE /api/cloudHardware/{cloudHardware_id}
 
 **Request Parameters** 
 
