@@ -1,7 +1,7 @@
 # CloudImage Actions
 ***
 
-## GET /cloudImage
+## GET /api/cloudImage
 
 **Request Parameters** None
 
@@ -9,16 +9,38 @@
 
 **Response** A list of all cloudImage entities stored in the database.
 
-    [
-      {"links":[{"href":"http://example.com:9000/cloudImage/1","rel":"self"}],"cloud":1,"image":2,"uuid":"regionOne/abc"},
-      {"links":[{"href":"http://example.com:9000/cloudImage/2","rel":"self"}],"cloud":1,"image":3,"uuid":"regionOne/xyz"}
-    ]
+```
+[  
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/cloudImage/1",
+            "rel":"self"
+         }
+      ],
+      "cloud":1,
+      "image":2,
+      "uuid":"regionOne/abc"
+   },
+   {  
+      "links":[  
+         {  
+            "href":"http://example.com:9000/cloudImage/2",
+            "rel":"self"
+         }
+      ],
+      "cloud":1,
+      "image":3,
+      "uuid":"regionOne/xyz"
+   }
+]
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized)
 
-## GET /cloudImage/{cloudImage_id}
+## GET /api/cloudImage/{cloudImage_id}
 
 **Request Parameters**
 
@@ -30,19 +52,37 @@ cloudImage_id    | The id of the cloudImage.
 
 **Response** Shows the selected cloudImage entity.
 
-    {"links":[{"href":"http://example.com:9000/cloudImage/1","rel":"self"}],"cloud":1,"image":2,"uuid":"regionOne/abc"}
+```
+{  
+   "links":[  
+      {  
+         "href":"http://example.com:9000/cloudImage/1",
+         "rel":"self"
+      }
+   ],
+   "cloud":1,
+   "image":2,
+   "uuid":"regionOne/abc"
+}
+```
 
 **Normal Response Code** 200
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found)
 
-## PUT /cloudImage
+## PUT /api/cloudImage
 
 **Request Parameters** none
 
 **Request** The cloudImage attributes cloud, image and uuid.
 
-    {"cloud":1,"image":2,"uuid":"regionOne/abc"}
+```
+{  
+   "cloud":1,
+   "image":2,
+   "uuid":"regionOne/abc"
+}   
+```
 
 **Response** No data.
 
@@ -50,7 +90,7 @@ cloudImage_id    | The id of the cloudImage.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 400 (bad request)
 
-## POST /cloudImage/{cloudImage_id}
+## POST /api/cloudImage/{cloudImage_id}
 
 **Request Parameters** 
 
@@ -60,7 +100,13 @@ cloudImage_id    | The id of the cloudImage to update.
 
 **Request** The cloudImage attributes cloud, image and uuid.
 
-    {"cloud":1,"image":2,"uuid":"regionOne/abc"}
+```
+{  
+   "cloud":1,
+   "image":2,
+   "uuid":"regionOne/abc"
+}
+```
 
 **Response** No data.
 
@@ -68,7 +114,7 @@ cloudImage_id    | The id of the cloudImage to update.
 
 **Error Response Code** 500 (server error), 403 (forbidden), 401 (unauthorized), 404 (not found), 400 (bad request)
 
-## DELETE /cloudImage/{cloudImage_id}
+## DELETE /api/cloudImage/{cloudImage_id}
 
 **Request Parameters** 
 
