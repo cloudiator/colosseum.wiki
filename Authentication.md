@@ -1,4 +1,4 @@
-# Api Actions
+# Authentication Actions
 ***
 
 ## GET /api/login
