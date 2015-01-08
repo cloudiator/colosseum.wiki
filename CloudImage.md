@@ -20,7 +20,7 @@
       ],
       "cloud":1,
       "image":2,
-      "uuid":"regionOne/abc"
+      "cloudUuid":"regionOne/abc"
    },
    {  
       "links":[  
@@ -31,7 +31,7 @@
       ],
       "cloud":1,
       "image":3,
-      "uuid":"regionOne/xyz"
+      "cloudUuid":"regionOne/xyz"
    }
 ]
 ```
@@ -62,7 +62,7 @@ cloudImage_id    | The id of the cloudImage.
    ],
    "cloud":1,
    "image":2,
-   "uuid":"regionOne/abc"
+   "cloudUuid":"regionOne/abc"
 }
 ```
 
@@ -80,7 +80,7 @@ cloudImage_id    | The id of the cloudImage.
 {  
    "cloud":1,
    "image":2,
-   "uuid":"regionOne/abc"
+   "cloudUuid":"regionOne/abc"
 }   
 ```
 
@@ -104,7 +104,7 @@ cloudImage_id    | The id of the cloudImage to update.
 {  
    "cloud":1,
    "image":2,
-   "uuid":"regionOne/abc"
+   "cloudUuid":"regionOne/abc"
 }
 ```
 
