@@ -20,7 +20,7 @@
       ],
       "cloud":1,
       "hardware":1,
-      "cloudUuid":"m1.tiny"
+      "cloudUuid":"939c4993-8562-42af-a80c-d8829863d433"
    },
    {  
       "links":[  
@@ -31,7 +31,7 @@
       ],
       "cloud":1,
       "hardware":2,
-      "cloudUuid":"m1.tiny"
+      "cloudUuid":"939c4993-8562-42af-a80c-d8829863d433"
    }
 ]
 ```
@@ -62,7 +62,7 @@ cloudHardware_id    | The id of the cloudHardware.
    ],
    "cloud":1,
    "hardware":1,
-   "cloudUuid":"m1.tiny"
+   "cloudUuid":"939c4993-8562-42af-a80c-d8829863d433"
 }
 ```
 
@@ -80,7 +80,7 @@ cloudHardware_id    | The id of the cloudHardware.
 {  
    "cloud":1,
    "hardware":1,
-   "cloudUuid":"m1.tiny"
+   "cloudUuid":"939c4993-8562-42af-a80c-d8829863d433"
 }
 ```
 
@@ -104,7 +104,7 @@ cloudHardware_id    | The id of the cloudHardware to update.
 {  
    "cloud":1,
    "hardware":1,
-   "cloudUuid":"m1.tiny"
+   "cloudUuid":"939c4993-8562-42af-a80c-d8829863d433"
 }
 ```
 
