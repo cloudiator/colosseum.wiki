@@ -20,7 +20,7 @@
       ],
       "cloud":1,
       "hardware":1,
-      "cloudUuid":"regionOne/xyz"
+      "cloudUuid":"m1.tiny"
    },
    {  
       "links":[  
@@ -31,7 +31,7 @@
       ],
       "cloud":1,
       "hardware":2,
-      "cloudUuid":"regionOne/abc"
+      "cloudUuid":"m1.tiny"
    }
 ]
 ```
@@ -62,7 +62,7 @@ cloudHardware_id    | The id of the cloudHardware.
    ],
    "cloud":1,
    "hardware":1,
-   "cloudUuid":"regionOne/xyz"
+   "cloudUuid":"m1.tiny"
 }
 ```
 
@@ -80,7 +80,7 @@ cloudHardware_id    | The id of the cloudHardware.
 {  
    "cloud":1,
    "hardware":1,
-   "cloudUuid":"regionOne/xyz"
+   "cloudUuid":"m1.tiny"
 }
 ```
 
@@ -104,7 +104,7 @@ cloudHardware_id    | The id of the cloudHardware to update.
 {  
    "cloud":1,
    "hardware":1,
-   "cloudUuid":"regionOne/xyz"
+   "cloudUuid":"m1.tiny"
 }
 ```
 
