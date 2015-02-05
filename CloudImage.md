@@ -20,7 +20,7 @@
       ],
       "cloud":1,
       "image":2,
-      "cloudUuid":"regionOne/abc"
+      "cloudUuid":"1bbdd137-9eed-494b-b4eb-70a5fbe285d2"
    },
    {  
       "links":[  
@@ -31,7 +31,7 @@
       ],
       "cloud":1,
       "image":3,
-      "cloudUuid":"regionOne/xyz"
+      "cloudUuid":"1bbdd137-9eed-494b-b4eb-70a5fbe285d2"
    }
 ]
 ```
@@ -62,7 +62,7 @@ cloudImage_id    | The id of the cloudImage.
    ],
    "cloud":1,
    "image":2,
-   "cloudUuid":"regionOne/abc"
+   "cloudUuid":"1bbdd137-9eed-494b-b4eb-70a5fbe285d2"
 }
 ```
 
@@ -80,7 +80,7 @@ cloudImage_id    | The id of the cloudImage.
 {  
    "cloud":1,
    "image":2,
-   "cloudUuid":"regionOne/abc"
+   "cloudUuid":"1bbdd137-9eed-494b-b4eb-70a5fbe285d2"
 }   
 ```
 
@@ -104,7 +104,7 @@ cloudImage_id    | The id of the cloudImage to update.
 {  
    "cloud":1,
    "image":2,
-   "cloudUuid":"regionOne/abc"
+   "cloudUuid":"1bbdd137-9eed-494b-b4eb-70a5fbe285d2"
 }
 ```
 
