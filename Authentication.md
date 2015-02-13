@@ -1,7 +1,7 @@
 # Authentication Actions
 ***
 
-## GET /api/login
+## POST /api/login
 
 **Request Parameters**
 
